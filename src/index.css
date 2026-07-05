@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-menu: "Inter", sans-serif;
+
+  --color-malachite-50: #F0F9F9;
+  --color-malachite-100: #DEF2F1;
+  --color-malachite-200: #BCE6E4;
+  --color-malachite-300: #86D5D2;
+  --color-malachite-400: #41C8C3;
+  --color-malachite-500: #1FA39E;
+  --color-malachite-600: #107F7B;
+  --color-malachite-700: #0A615F;
+  --color-malachite-800: #064644;
+  --color-malachite-900: #042F2E;
+
+  --color-aubergine-100: #EEE3F2;
+  --color-aubergine-300: #C9ACD2;
+  --color-aubergine-500: #995BAE;
+  --color-aubergine-600: #7A3D8F;
+  --color-aubergine-700: #5D2B6E;
+  --color-aubergine-900: #33153C;
+
+  --color-brass-100: #F4E6D7;
+  --color-brass-300: #DBBA94;
+  --color-brass-500: #BD8442;
+  --color-brass-600: #9B6A31;
+  --color-brass-700: #774F22;
+
+  --color-graphite-25: #F9FAFB;
+  --color-graphite-50: #F3F5F7;
+  --color-graphite-100: #E7ECEE;
+  --color-graphite-200: #D3DBDE;
+  --color-graphite-300: #B5BFC5;
+  --color-graphite-400: #8F9CA3;
+  --color-graphite-500: #6A7981;
+  --color-graphite-600: #4C5A61;
+  --color-graphite-700: #354046;
+  --color-graphite-800: #222B2F;
+  --color-graphite-900: #141B1F;
+  --color-graphite-950: #0C1113;
+}
+
+@layer utilities {
+  .font-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-graphite-200);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-graphite-300);
+}

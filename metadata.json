@@ -1,0 +1,6 @@
+{
+  "name": "DynamicMenu",
+  "description": "Enterprise-grade digital menu SaaS platform for modern hospitality. Customize interactive menus, generate dynamic table-specific QR codes, run tableside orders, and review analytics.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
